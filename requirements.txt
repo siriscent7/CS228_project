@@ -1,7 +1,7 @@
-onnx
-onnxruntime
 numpy
+pillow
 pandas
 matplotlib
 scikit-learn
-pillow
+onnx
+onnxruntime

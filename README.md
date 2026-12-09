@@ -5,6 +5,8 @@ adaptive-precision face verification. The system uses a fast INT8 model for
 every verification pair and selectively rechecks only high-risk pairs with the
 original FP32 model.
 
+Demo: Link[https://drive.google.com/file/d/1fWDfIFubyowjIW_uk5t9m6DCihi7MNq9/view?usp=drive_link]
+
 The central research question is:
 
 > Can a calibrated scheduler preserve FP32 face-verification decisions while
